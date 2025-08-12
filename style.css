@@ -1,0 +1,282 @@
+* {
+    margin: 0%;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #000000;
+    color: #fff;
+    margin: 50px;
+    overflow-X: hidden;
+}
+
+header {
+    width: auto;
+    height: 50px;
+    padding: 5px;
+}
+
+.body {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    background-color: black;
+
+}
+
+.icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 500px;
+    height: 50px;
+    padding: 10px;
+}
+
+a {
+    margin: 5px;
+    border-radius: 50%;
+    box-sizing: border-box;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    transition: 0.3s ease;
+    font-size: 2rem;
+    color: var(--color);
+
+}
+
+a:hover {
+    background: var(--color);
+    color: #000;
+    cursor: pointer;
+    box-shadow: 0 0 5px var(--color),
+        0 0 50px var(--color),
+        0 0 75px var(--color),
+        0 0 100px var(--color);
+}
+
+#posicoes {
+    display: flex;
+    flex-direction: row;
+    /* Imagem e texto lado a lado */
+    align-items: center;
+    margin-bottom: 150px;
+}
+
+#texto-txt {
+    padding: 30px;
+    margin-bottom: 150px;
+    font-size: 100px;
+    text-align: center;
+    width: 90%;
+
+
+}
+
+.class-img {
+    height: 550px;
+    width: 20%;
+    margin-left: 100px;
+}
+
+#posicao {
+    display: flex;
+    align-items: center;
+}
+
+#txt {
+    text-indent: 30px;
+    text-align: justify;
+    font-weight: bold;
+    font-style: italic;
+    font-size: 1.0em;
+    line-height: 1.5;
+    margin-bottom: 25px;
+
+
+}
+
+h2 {
+    text-align: center;
+    font-size: 90px;
+}
+
+#txt-h2 {
+    text-align: center;
+    font-size: 60px;
+}
+
+/*p {
+    text-align: center;
+    font-size: 30px;
+}*/
+
+/*img {
+    width: 510px;
+
+}*/
+
+section {
+    display: grid;
+    place-items: normal;
+    align-items: normal;
+    min-height: 100vh;
+}
+
+.hidden {
+    opacity: 0;
+    /* filter faz o efeito dos elementos aparecer aos poucos*/
+    filter: blur(15px);
+    transform: translateX(100px);
+    transition: all 2s;
+}
+
+
+.show {
+    opacity: 1;
+    /* filter faz o efeito dos elementos desaparecer com blur (0)*/
+    filter: blur(0);
+    transform: translateX(0);
+    transition: all 2s;
+}
+
+#meus-projetos-h2 {
+    text-align: center;
+    font-size: 90px;
+
+}
+
+.logo {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin-bottom: 20%;
+    gap: 400px;
+}
+
+.a-avatar {
+    display: block;
+    font-size: 20px;
+    color: #ffffff;
+    width: 400px;
+    text-align: center;
+    text-decoration: none;
+
+}
+
+.a-avatar:hover {
+    text-decoration: underline;
+    color: #ffffff;
+
+}
+
+.avatar {
+
+    width: 200px;
+    height: 300px;
+    margin: center;
+    text-decoration: none;
+    color: #ffffff;
+}
+
+.cel {
+    width: center;
+    height: 50%;
+    text-align: center;
+    margin-top: 1px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* nth-child pega os filhos da classe */
+.logo :nth-child(2) {
+    transition-delay: 400ms;
+
+}
+
+.logo :nth-child(3) {
+    transition-delay: 800ms;
+}
+
+.logo :nth-child(4) {
+    transition-delay: 1000ms;
+
+}
+
+@media (max-width: 768px) {
+
+    .icons {
+        width: 350px;
+        height: 50px;
+    }
+
+    #posicoes {
+        flex-direction: column;
+
+    }
+
+    .class-img {
+        width: 29%;
+        margin-right: auto;
+        margin-bottom: 60px;
+
+    }
+
+    #texto-txt {
+        width: 100%;
+        height: 100%;
+        font-size: 50px;
+        text-align: center;
+        margin: 10px;
+    }
+
+    #txt-h2 {
+        text-align: center;
+        width: 65%;
+        font-size: 40px;
+        margin: 10px;
+    }
+
+    #txt {
+       
+        margin: 50px;
+    }
+
+    #posicao {
+        width: 80%;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+
+    }
+
+    #meus-projetos-h2 {
+        text-align: center;
+        width: 40%;
+        font-size: 60px;
+
+    }
+
+    .a-avatar {
+        width: 100%;
+        height: 100%;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+
+    }
+
+
+    .logo {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+}
